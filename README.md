@@ -1,9 +1,5 @@
 # AI-LLM
 
-Author: Gresa Hisa
-
----
-
 This repository contains all my work across artificial intelligence, machine learning, deep learning, reinforcement learning, data science, and web scraping. Each subject area has its own dedicated folder — projects, code, datasets, and documentation all kept together per topic. Nothing is mixed between categories.
 
 The `resources/` folder is completely separate from the project work. It exists purely as a reference — a collection of open source models, public datasets, and tools worth knowing about, independent of anything built here.
@@ -47,3 +43,10 @@ A standalone reference collection with no direct connection to any project in th
 ---
 
 Each folder maintains its own structure with per-project subfolders containing code, datasets, and documentation kept together.
+
+---
+
+<p align="center">
+  Author<br>
+  <b>Gresa Hisa</b>
+</p>
