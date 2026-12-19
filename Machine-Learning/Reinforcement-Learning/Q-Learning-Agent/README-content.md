@@ -49,5 +49,10 @@ Apply to OpenAI Gym environments (FrozenLake-v1, Taxi-v3, etc.)
 Add reward shaping or decaying learning rate
 Convert to Deep Q-Network (DQN) for continuous spaces
 
-# Author
-Developed by Gresa Hisa (@gresium) — AI & Cybersecurity Engineer
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

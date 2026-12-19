@@ -38,3 +38,10 @@ Developed by **Gresa Hisa (@gresium)**
 AI & Cybersecurity Engineer 
 GitHub: https://github.com/gresium
 
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

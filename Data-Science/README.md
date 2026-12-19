@@ -47,3 +47,11 @@ All projects use Python as the primary language. Libraries and environments used
 ---
 
 Each project folder contains its own README with a full breakdown of the problem, methodology, results, and how to run the code.
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

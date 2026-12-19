@@ -69,3 +69,10 @@ This project’s model expects input shape (batch, time_steps, features).
 If you see shape errors, ensure the prediction code uses:
 (1, 1, 88) instead of (1, 88) (adds the missing time-step dimension).
 
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

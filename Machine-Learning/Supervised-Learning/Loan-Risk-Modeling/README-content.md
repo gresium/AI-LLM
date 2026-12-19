@@ -36,5 +36,10 @@ Hyperparameter tuning (hidden layers, max_iter)
 Feature selection and scaling improvements
 Benchmark against Random Forest or XGBoost
 
-# Author
-Developed by Gresa Hisa (@gresium) — AI & Cybersecurity Engineer
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

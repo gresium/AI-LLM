@@ -106,3 +106,10 @@ Some topics may overlap and can be merged to improve stakeholder readability, fo
 Developed by Gresa Hisa (@gresium) — AI & Cybersecurity Engineer | AI & Machine Learning Specialist
 GitHub: https://github.com/gresium
 
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

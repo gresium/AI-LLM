@@ -32,5 +32,10 @@ Use deep learning (LSTM, BERT) for better accuracy
 Add visual personality dashboards
 Integrate with APIs for live predictions
 
-# Author
-Developed by Gresa Hisa 
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

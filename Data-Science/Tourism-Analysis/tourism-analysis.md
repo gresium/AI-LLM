@@ -119,3 +119,11 @@ Both methods allow querying by place name and returning the top N most similar d
 | user.csv | Visitor demographics dataset |
 | tourism_rating.csv | User-place rating dataset |
 | tourism_with_id.xlsx | Tourist place metadata |
+
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

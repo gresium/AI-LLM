@@ -48,5 +48,10 @@ Visualize Q-values for board positions
 Experiment with different reward functions
 Extend to other games (e.g., Connect Four)
 
-# Author
-Developed by Gresa Hisa (@gresium) — AI & Cybersecurity Engineer
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

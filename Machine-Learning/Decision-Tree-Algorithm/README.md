@@ -61,5 +61,10 @@ This project builds a **Decision Tree Regression model** to predict diamond pric
 Developed by **Gresa Hisa (@gresium)**  
 AI & Machine Learning Engineer | Cybersecurity Engineer
 
+---
 
+<div align="center">
 
+**Author / Gresa Hisa**
+
+</div>

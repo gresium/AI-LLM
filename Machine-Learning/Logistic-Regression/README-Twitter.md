@@ -146,3 +146,10 @@ Metrics reported:
 - Recall (hate=1): ~0.77
 - F1 (hate=1): ~0.58
 
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

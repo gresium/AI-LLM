@@ -37,5 +37,10 @@ Accuracy metrics and visual performance summary.
 # Results
 The system successfully detects and recognizes multiple faces in real time with high accuracy and minimal latency.
 
-# Author
-Developed by Gresa Hisa  — AI & Cybersecurity Engineer
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

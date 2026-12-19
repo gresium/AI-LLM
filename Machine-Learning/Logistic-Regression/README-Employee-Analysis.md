@@ -56,5 +56,10 @@ Audit bias across demographics
 Exclude protected attributes
 Human review required for all automated outputs
 
-# Author
-Developed by Gresa Hisa (@gresium) — AI & Cybersecurity Engineer
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

@@ -36,5 +36,10 @@ Add hyperparameter tuning (GridSearchCV)
 Compare with SVM and KNN classifiers
 Deploy model via Flask or Streamlit
 
-# Author
-Developed by Gresa Hisa (@gresium) — AI & Cybersecurity Engineer
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>

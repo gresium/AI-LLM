@@ -25,5 +25,10 @@ The top two components captured over 90% of total variance.
 PCA visualization demonstrated clear separation between benign and malignant samples.
 Identified which features contribute most to diagnostic variance.
 
-# Author
-Developed by Gresa Hisa — AI & Cybersecurity Engineer 
+---
+
+<div align="center">
+
+**Author / Gresa Hisa**
+
+</div>
