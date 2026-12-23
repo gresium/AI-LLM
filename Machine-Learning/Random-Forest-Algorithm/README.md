@@ -40,6 +40,6 @@ Deploy model via Flask or Streamlit
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

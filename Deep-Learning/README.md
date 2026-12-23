@@ -5,6 +5,6 @@ Deep learning and neural network projects focused on supervised learning with Mu
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

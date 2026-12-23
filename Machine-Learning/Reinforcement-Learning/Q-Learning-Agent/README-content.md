@@ -53,6 +53,6 @@ Convert to Deep Q-Network (DQN) for continuous spaces
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

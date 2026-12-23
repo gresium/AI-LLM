@@ -60,6 +60,6 @@ Human review required for all automated outputs
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

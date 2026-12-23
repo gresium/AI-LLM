@@ -52,6 +52,6 @@ Each project folder contains its own README with a full breakdown of the problem
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

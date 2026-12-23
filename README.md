@@ -25,6 +25,6 @@ This is a learning repository and it keeps changing. Some folders are still empt
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

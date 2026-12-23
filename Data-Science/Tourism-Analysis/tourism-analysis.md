@@ -124,6 +124,6 @@ Both methods allow querying by place name and returning the top N most similar d
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

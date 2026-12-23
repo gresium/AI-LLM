@@ -52,6 +52,6 @@ Extend to other games (e.g., Connect Four)
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

@@ -29,6 +29,6 @@ Identified which features contribute most to diagnostic variance.
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

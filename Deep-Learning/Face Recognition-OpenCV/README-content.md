@@ -41,6 +41,6 @@ The system successfully detects and recognizes multiple faces in real time with 
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>

@@ -73,6 +73,6 @@ If you see shape errors, ensure the prediction code uses:
 
 <div align="center">
 
-**Author / Gresa Hisa**
+**Author | Gresa Hisa**
 
 </div>
